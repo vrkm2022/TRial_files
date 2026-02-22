@@ -1,0 +1,331 @@
+2026-02-18 01:10:09 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:09 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:10:09 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:10:09 INFO  RegisterAccount:36 - Entering mandatory details for user: John
+2026-02-18 01:10:10 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:10:10 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:10:12 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:10:12 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:10:12 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:10:14 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:14 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:10:14 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:10:15 INFO  RegisterAccount:36 - Entering mandatory details for user: Amit
+2026-02-18 01:10:15 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:10:16 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:10:18 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:10:18 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:10:18 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:10:20 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:20 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:10:20 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:10:21 INFO  RegisterAccount:36 - Entering mandatory details for user: Sarah
+2026-02-18 01:10:21 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:10:21 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:10:23 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:10:23 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:10:23 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:10:25 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:25 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:10:25 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:10:26 INFO  RegisterAccount:85 - Entering all details for user: John
+2026-02-18 01:10:26 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:10:26 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:10:27 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:10:28 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:10:28 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:10:28 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:10:30 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:30 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:10:30 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:10:30 INFO  RegisterAccount:85 - Entering all details for user: Amit
+2026-02-18 01:10:31 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:10:31 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:10:31 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:10:32 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:10:32 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:10:32 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:10:35 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:35 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:10:35 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:10:35 INFO  RegisterAccount:85 - Entering all details for user: Sarah
+2026-02-18 01:10:36 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:10:36 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:10:36 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:10:37 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:10:37 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:10:37 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:10:40 INFO  RegisterAccount:38 - Browser launched and URL opened.
+2026-02-18 01:10:40 INFO  RegisterAccount:120 - **** Starting TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:10:40 INFO  RegisterAccount:125 - Clicked on Register Link
+2026-02-18 01:10:40 INFO  RegisterAccount:128 - Clicking Continue with empty fields
+2026-02-18 01:10:41 INFO  RegisterAccount:134 - Privacy Policy warning matched.
+2026-02-18 01:10:41 INFO  RegisterAccount:146 - First Name warning matched.
+2026-02-18 01:10:41 INFO  RegisterAccount:157 - Last Name warning matched.
+2026-02-18 01:10:41 INFO  RegisterAccount:168 - **** Finished TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:10:41 INFO  RegisterAccount:44 - Browser closed.
+2026-02-18 01:20:31 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:31 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:20:31 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:20:31 INFO  RegisterAccount:36 - Entering mandatory details for user: John
+2026-02-18 01:20:32 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:20:32 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:20:33 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:20:33 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:20:34 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:20:36 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:36 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:20:36 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:20:36 INFO  RegisterAccount:36 - Entering mandatory details for user: Amit
+2026-02-18 01:20:37 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:20:37 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:20:38 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:20:38 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:20:38 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:20:40 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:40 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:20:40 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:20:41 INFO  RegisterAccount:36 - Entering mandatory details for user: Sarah
+2026-02-18 01:20:41 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:20:42 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:20:42 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:20:42 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:20:43 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:20:45 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:45 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:20:45 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:20:46 INFO  RegisterAccount:85 - Entering all details for user: John
+2026-02-18 01:20:46 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:20:46 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:20:46 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:20:47 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:20:47 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:20:48 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:20:50 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:50 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:20:50 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:20:50 INFO  RegisterAccount:85 - Entering all details for user: Amit
+2026-02-18 01:20:51 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:20:51 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:20:51 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:20:52 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:20:52 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:20:52 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:20:54 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:54 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:20:54 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:20:55 INFO  RegisterAccount:85 - Entering all details for user: Sarah
+2026-02-18 01:20:56 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:20:56 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:20:56 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:20:57 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:20:57 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:20:57 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:20:59 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:20:59 INFO  RegisterAccount:120 - **** Starting TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:20:59 INFO  RegisterAccount:125 - Clicked on Register Link
+2026-02-18 01:20:59 INFO  RegisterAccount:128 - Clicking Continue with empty fields
+2026-02-18 01:21:00 INFO  RegisterAccount:134 - Privacy Policy warning matched.
+2026-02-18 01:21:00 INFO  RegisterAccount:146 - First Name warning matched.
+2026-02-18 01:21:00 INFO  RegisterAccount:157 - Last Name warning matched.
+2026-02-18 01:21:00 INFO  RegisterAccount:168 - **** Finished TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:21:00 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:23 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:23 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:22:23 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:22:24 INFO  RegisterAccount:36 - Entering mandatory details for user: John
+2026-02-18 01:22:24 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:22:24 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:22:26 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:22:26 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:22:26 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:28 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:28 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:22:28 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:22:29 INFO  RegisterAccount:36 - Entering mandatory details for user: Amit
+2026-02-18 01:22:30 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:22:30 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:22:31 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:22:31 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:22:31 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:33 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:33 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:22:33 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:22:34 INFO  RegisterAccount:36 - Entering mandatory details for user: Sarah
+2026-02-18 01:22:35 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:22:35 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:22:36 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:22:36 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:22:36 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:39 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:39 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:22:39 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:22:39 INFO  RegisterAccount:85 - Entering all details for user: John
+2026-02-18 01:22:40 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:22:40 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:22:40 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:22:41 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:22:41 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:22:41 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:44 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:44 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:22:44 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:22:44 INFO  RegisterAccount:85 - Entering all details for user: Amit
+2026-02-18 01:22:45 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:22:45 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:22:45 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:22:46 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:22:46 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:22:46 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:49 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:49 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:22:49 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:22:49 INFO  RegisterAccount:85 - Entering all details for user: Sarah
+2026-02-18 01:22:50 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:22:50 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:22:50 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:22:51 INFO  RegisterAccount:101 - Test Passed: Account created successfully.
+2026-02-18 01:22:51 INFO  RegisterAccount:113 - **** Finished TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:22:51 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:22:53 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:22:53 INFO  RegisterAccount:120 - **** Starting TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:22:53 INFO  RegisterAccount:125 - Clicked on Register Link
+2026-02-18 01:22:54 INFO  RegisterAccount:128 - Clicking Continue with empty fields
+2026-02-18 01:22:54 INFO  RegisterAccount:134 - Privacy Policy warning matched.
+2026-02-18 01:22:54 INFO  RegisterAccount:146 - First Name warning matched.
+2026-02-18 01:22:54 INFO  RegisterAccount:157 - Last Name warning matched.
+2026-02-18 01:22:54 INFO  RegisterAccount:168 - **** Finished TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:22:54 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:24:58 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:24:58 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:24:58 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:24:59 INFO  RegisterAccount:36 - Entering mandatory details for user: John
+2026-02-18 01:25:00 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:25:00 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:25:01 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:25:01 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:25:01 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:25:04 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:25:04 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:25:04 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:25:05 INFO  RegisterAccount:36 - Entering mandatory details for user: Amit
+2026-02-18 01:25:05 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:25:06 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:25:07 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:25:07 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:25:07 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:25:09 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:25:09 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:25:09 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:25:10 INFO  RegisterAccount:36 - Entering mandatory details for user: Sarah
+2026-02-18 01:25:10 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:25:10 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:25:11 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:25:11 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:25:11 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:25:14 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:25:14 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:25:14 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:25:15 INFO  RegisterAccount:85 - Entering all details for user: John
+2026-02-18 01:25:15 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:25:15 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:25:15 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:25:16 ERROR RegisterAccount:104 - Test Failed: Account creation message mismatch.
+2026-02-18 01:28:38 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:28:38 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:28:38 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:28:38 INFO  RegisterAccount:36 - Entering mandatory details for user: John
+2026-02-18 01:28:39 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:28:39 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:28:40 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:28:40 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:28:40 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:28:43 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:28:43 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:28:43 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:28:43 INFO  RegisterAccount:36 - Entering mandatory details for user: Amit
+2026-02-18 01:28:44 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:28:44 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:28:45 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:28:45 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:28:45 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:28:47 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:28:47 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:28:47 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:28:48 INFO  RegisterAccount:36 - Entering mandatory details for user: Sarah
+2026-02-18 01:28:48 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:28:48 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:28:49 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:28:49 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:28:50 INFO  RegisterAccount:49 - Browser closed.
+2026-02-18 01:28:52 INFO  RegisterAccount:43 - Browser launched and URL opened.
+2026-02-18 01:28:52 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:28:52 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:28:53 INFO  RegisterAccount:85 - Entering all details for user: John
+2026-02-18 01:28:53 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:28:53 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:28:53 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:28:54 ERROR RegisterAccount:104 - Test Failed: Account creation message mismatch.
+2026-02-18 01:33:11 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:11 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:33:11 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:33:12 INFO  RegisterAccount:36 - Entering mandatory details for user: John
+2026-02-18 01:33:12 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:33:13 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:33:14 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:33:14 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:33:14 INFO  RegisterAccount:50 - Browser closed.
+2026-02-18 01:33:17 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:17 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:33:17 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:33:17 INFO  RegisterAccount:36 - Entering mandatory details for user: Amit
+2026-02-18 01:33:18 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:33:18 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:33:19 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:33:19 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:33:19 INFO  RegisterAccount:50 - Browser closed.
+2026-02-18 01:33:22 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:22 INFO  RegisterAccount:19 - **** Starting TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:33:22 INFO  RegisterAccount:24 - Clicked on Register Link
+2026-02-18 01:33:22 INFO  RegisterAccount:36 - Entering mandatory details for user: Sarah
+2026-02-18 01:33:23 INFO  RegisterAccount:39 - Selecting Privacy Policy
+2026-02-18 01:33:23 INFO  RegisterAccount:42 - Clicking Continue button
+2026-02-18 01:33:24 INFO  RegisterAccount:49 - Test Passed: Account created successfully.
+2026-02-18 01:33:24 INFO  RegisterAccount:61 - **** Finished TC_001_RegisterAccount_MandatoryFields ****
+2026-02-18 01:33:24 INFO  RegisterAccount:50 - Browser closed.
+2026-02-18 01:33:27 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:27 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:33:27 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:33:27 INFO  RegisterAccount:85 - Entering all details for user: John
+2026-02-18 01:33:28 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:33:28 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:33:28 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:33:29 ERROR RegisterAccount:104 - Test Failed: Account creation message mismatch.
+2026-02-18 01:33:29 INFO  RegisterAccount:50 - Browser closed.
+2026-02-18 01:33:32 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:32 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:33:32 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:33:32 INFO  RegisterAccount:85 - Entering all details for user: Amit
+2026-02-18 01:33:33 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:33:33 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:33:33 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:33:34 ERROR RegisterAccount:104 - Test Failed: Account creation message mismatch.
+2026-02-18 01:33:34 INFO  RegisterAccount:50 - Browser closed.
+2026-02-18 01:33:37 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:37 INFO  RegisterAccount:68 - **** Starting TC_002_RegisterAccount_AllFields ****
+2026-02-18 01:33:37 INFO  RegisterAccount:73 - Clicked on Register Link
+2026-02-18 01:33:38 INFO  RegisterAccount:85 - Entering all details for user: Sarah
+2026-02-18 01:33:38 INFO  RegisterAccount:88 - Selecting Newsletter
+2026-02-18 01:33:38 INFO  RegisterAccount:91 - Selecting Privacy Policy
+2026-02-18 01:33:38 INFO  RegisterAccount:94 - Clicking Continue button
+2026-02-18 01:33:39 ERROR RegisterAccount:104 - Test Failed: Account creation message mismatch.
+2026-02-18 01:33:40 INFO  RegisterAccount:50 - Browser closed.
+2026-02-18 01:33:42 INFO  RegisterAccount:44 - Browser launched and URL opened.
+2026-02-18 01:33:42 INFO  RegisterAccount:120 - **** Starting TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:33:42 INFO  RegisterAccount:125 - Clicked on Register Link
+2026-02-18 01:33:43 INFO  RegisterAccount:128 - Clicking Continue with empty fields
+2026-02-18 01:33:44 INFO  RegisterAccount:134 - Privacy Policy warning matched.
+2026-02-18 01:33:44 INFO  RegisterAccount:146 - First Name warning matched.
+2026-02-18 01:33:44 INFO  RegisterAccount:157 - Last Name warning matched.
+2026-02-18 01:33:44 INFO  RegisterAccount:168 - **** Finished TC_003_RegisterAccount_NoFields ****
+2026-02-18 01:33:44 INFO  RegisterAccount:50 - Browser closed.
